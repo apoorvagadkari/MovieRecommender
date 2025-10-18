@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Input Form</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Movie Recommender</h1>
+        <form id="userForm">
+            <div class="form-group">
+                <label for="genre">Genres:</label>
+                <select id="genre" name="genre" required>
+                    <option value="">Select a genre</option>
+                    <option value="All">All</option>
+                    <option value="Comedy">Comedy</option>
+                    <option value="Action">Action</option>
+                    <option value="Romance">Romance</option>
+                    <option value="Crime">Crime</option>
+                    <option value="Thrill">Thrill</option>
+                    <option value="Gore">Gore</option>
+                    <option value="Drama">Drama</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="userInput">Enter your text:</label>
+                <input type="text" id="userInput" name="userInput" placeholder="Type something...">
+            </div>
+            <div class="form-group">
+                <label for="releaseDate">Select release date:</label>
+                <select id="releaseDate" name="releaseDate">
+                    <option value="">Select a date</option>
+                </select>
+            </div>
+            <button type="submit" class="submit-btn">Submit</button>
+        </form>
+        <div id="movieCount" class="movie-count"></div>
+        <div id="result" class="result"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

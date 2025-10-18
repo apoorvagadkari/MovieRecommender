@@ -1,0 +1,17 @@
+{
+  "name": "movie-recommender",
+  "version": "1.0.0",
+  "description": "Movie recommender with Wikipedia data fetching",
+  "main": "app.js",
+  "scripts": {
+    "fetch": "node fetchMovies.js",
+    "server": "json-server --watch db.json",
+    "start": "npm run fetch && npm run server"
+  },
+  "keywords": ["movies", "recommender"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "json-server": "^0.17.4"
+  }
+}
